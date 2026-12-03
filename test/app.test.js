@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 // -----------------------------------------------------------------------------
 // The app end to end: the SDK's fake Gladys, a scripted Tessie API and a
 // virtual clock (testClock: every read moves 1 µs, timers fire in order).
@@ -43,15 +44,17 @@ async function stopAll(t, ctx) {
   return ctx;
 }
 
+const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
+
 test('first read: Discovery, fresh states as new, status; the token only in the header', async (t) => {
   const { gladys, tessie } = await stopAll(t, await setup());
   assert.equal(reads(tessie), 1);
   const [req] = tessie.requests;
   assert.equal(req.query.only_active, 'true');
   assert.equal(req.headers.authorization, `Bearer ${TOKEN}`);
-  assert.match(
+  assert.equal(
     req.headers['user-agent'],
-    /^gladys-tessie\/0\.1\.0 \(\+https:\/\/github\.com\/LM1LC3N7\/gladys-tessie\)$/,
+    `gladys-tessie/${pkg.version} (+https://github.com/LM1LC3N7/gladys-tessie)`,
   );
   assert.equal(req.headers.accept, 'application/json');
   assert.equal(req.redirect, 'manual');

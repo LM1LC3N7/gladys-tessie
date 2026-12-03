@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+
 // -----------------------------------------------------------------------------
 // Keys shared with the manifest (frozen: users store them in their scenes and
 // configuration) and the tuning of the integration.
@@ -7,7 +9,10 @@ export const SECOND = 1000;
 export const MINUTE = 60 * SECOND;
 export const HOUR = 60 * MINUTE;
 
-export const VERSION = '0.1.0';
+/** The version of the package (the release bumps it): the User-Agent follows. */
+export const VERSION = JSON.parse(
+  readFileSync(new URL('../package.json', import.meta.url), 'utf8'),
+).version;
 export const USER_AGENT = `gladys-tessie/${VERSION} (+https://github.com/LM1LC3N7/gladys-tessie)`;
 
 /** Manifest `actions` keys. */
