@@ -30,3 +30,5 @@ file in `node_modules`:
 `test/helpers/clock.js` is a copy of `src/clock.mjs` of gladys-testkit
 (Apache-2.0, the same author as this integration). It is not part of the
 image.
+
+Tessie and its logo are trademarks of Tessie Technology LLC; Tesla and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Tessie Technology LLC nor by Tesla.

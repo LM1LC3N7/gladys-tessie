@@ -76,3 +76,5 @@ builds the multi-arch image to GHCR and publishes the GitHub Release.
 
 Apache-2.0 (`LICENSE`). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 (also shipped in the Docker image).
+
+Tessie and its logo are trademarks of Tessie Technology LLC; Tesla and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Tessie Technology LLC nor by Tesla.

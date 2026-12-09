@@ -104,3 +104,5 @@ in the integration's settings in Gladys (never shown in the form) and in
 database restored without them and integration reinstalled), the cars come
 back in Discovery as new devices: the old devices, their history and the
 scenes using them must be moved to the new ones.
+
+Tessie and its logo are trademarks of Tessie Technology LLC; Tesla and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Tessie Technology LLC nor by Tesla.

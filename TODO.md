@@ -88,3 +88,4 @@ Handoff document: what is done, what was decided, what comes next.
   of the car: published when it changes, without a date (review r1 m9).
 - CI: `timeout-minutes: 20` added to the jobs of `ci.yml` (as the sibling
   integrations).
+- Official logo (rule of Louis 2026-12-05): forbidden. https://tessie.com/terms section 3.2 restricts the use of the Tessie Technology LLC name, logo and graphics ("shall not be used in any way to promote products developed with Tessie"), all rights reserved. Owner Tessie Technology LLC read there (Tesla: owner unread, tesla.com answers 403).

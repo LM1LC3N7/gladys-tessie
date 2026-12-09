@@ -114,3 +114,5 @@ rien. Si les deux sont perdues (base Gladys restaurée sans elle et intégration
 réinstallée), les voitures reviennent dans Découverte comme de nouveaux
 appareils : les anciens, leur historique et les scènes qui les utilisent sont
 à reporter sur les nouveaux.
+
+Tessie et son logo sont des marques de Tessie Technology LLC ; Tesla et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Tessie Technology LLC ni avec Tesla, et non approuvée par eux.
