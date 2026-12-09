@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Trademark notice for Tessie and Tesla (no logo: the Tessie terms restrict the use of its name and logo)
@@ -51,6 +53,7 @@ the notes of the version's GitHub Release.
   10 cars and 250 states a minute.
 - "Test the connection" button; user guides in English and French.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-tessie/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-tessie/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-tessie/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-tessie/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-tessie/releases/tag/v0.1.1
